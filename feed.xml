@@ -1644,5 +1644,14 @@
       <itunes:duration>01:12:08</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>HANUKKAH. The Hidden Power of the Eighth Night ｜ Rabbi Israel Yakobov</title>
+      <description>HANUKKAH. The Hidden Power of the Eighth Night ｜ Rabbi Israel Yakobov</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rabbi-israel-yakobov-shiurim/HANUKKAH.%20The%20Hidden%20Power%20of%20the%20Eighth%20Night%20%EF%BD%9C%20Rabbi%20Israel%20Yakobov.mp3" length="40167980" type="audio/mpeg"/>
+      <guid isPermaLink="false">HANUKKAH. The Hidden Power of the Eighth Night ｜ Rabbi Israel Yakobov.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 15:58:28 -0000</pubDate>
+      <itunes:duration>01:15:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
